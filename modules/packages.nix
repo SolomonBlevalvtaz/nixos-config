@@ -17,7 +17,7 @@
     qbittorrent
     gh
     steam
-    (builtins.getFlake "github:areofyl/fetch").packages.${pkgs.stdenv.hostPlatform.system}.default
+    pkgs.fetch
     vlc
     ydotool
     evsieve
@@ -28,6 +28,6 @@
     kdePackages.kdenlive
   ];
 
-  boot.extraModulePackages = [ config.boot.kernelPackages.r8125 ];
+  # boot.extraModulePackages = [ config.boot.kernelPackages.r8125 ];
   # boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
 }
