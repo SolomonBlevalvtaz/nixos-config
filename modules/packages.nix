@@ -29,5 +29,5 @@
   ];
 
   # boot.extraModulePackages = [ config.boot.kernelPackages.r8125 ];
-  # boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
+    boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
 }
