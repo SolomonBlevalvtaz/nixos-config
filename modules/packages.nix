@@ -17,7 +17,7 @@
     qbittorrent
     gh
     steam
-    pkgs.fetch
+    fetch
     vlc
     ydotool
     evsieve
@@ -26,6 +26,7 @@
     gnumake
     python3
     kdePackages.kdenlive
+    cowsay
   ];
 
   # boot.extraModulePackages = [ config.boot.kernelPackages.r8125 ];
